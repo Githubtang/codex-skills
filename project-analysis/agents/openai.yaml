@@ -1,0 +1,3 @@
+interface:
+  display_name: "项目分析与开发方案"
+  short_description: "只读分析项目需求、用 Mermaid 解释调用链，并整理 Git 手动提交清单"
